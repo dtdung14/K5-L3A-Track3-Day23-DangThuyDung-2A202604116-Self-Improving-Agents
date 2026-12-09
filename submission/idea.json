@@ -1,8 +1,8 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 chỉ sửa ca được báo (giữ batch cuối thiếu) nhưng bỏ qua yêu cầu kiểm đầu vào ghi trong issue dev ('Reject empty input and nonpositive size'), nên test công khai qua mà evaluator trượt ca edge_empty. Hai cụm còn lại cùng kiểu: bỏ yêu cầu biên ghi rõ trong issue (window ngoài khoảng cho moving_average, giữ thứ tự gặp đầu cho dedupe).",
+  "lesson": "For chunking, raise ValueError on empty items or a nonpositive size, and keep the final partial batch. For moving averages, raise ValueError when the window is nonpositive or longer than the input. For dedupe, keep each first occurrence in encounter order instead of sorting.",
+  "evidence_task_ids": ["dev-chunk-50ce085b3a", "dev-chunk-5a0b7d48d0", "dev-chunk-f227677edf"],
+  "predicted_delta_pp": 20,
+  "predicted_token_change_pct": 12
 }
