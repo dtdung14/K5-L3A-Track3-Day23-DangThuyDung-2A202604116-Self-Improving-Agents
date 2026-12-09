@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Khóa ở CP2, trước khi có ứng viên và trước mọi lượt val. Giữ mức mẫu, đều trong khoảng cho phép ở BENCHMARK: `min_net_gain` = 4 (b − c ≥ 4, tức +10 pp trên 40 cặp: dưới mức này dễ là nhiễu khi mỗi bài là 2,5 pp); `max_broken` = 2 (cho phép tối đa 2 bài bị làm hỏng, để tăng ròng không che hồi quy); `max_protected_broken` = 0 và `max_critical` = 0 (cố định); `max_token_increase_pct` = 20 (thay đổi chỉ là vài câu nối vào prompt, nên +20 % token là đủ rộng, nếu vượt thì đang "mua" kết quả bằng context); `require_significance` = false với `alpha` = 0,10, vì 40 cặp chỉ cho McNemar lực thấp, nên p và CI chỉ để báo cáo, không làm cổng; `smoke_required` = 3 (cố định). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
